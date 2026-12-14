@@ -1,2 +1,6 @@
 creditcard.csv
 fashion-mnist_train.csv
+hb_dir/
+hb_heart/
+__pycache__/
+.idea/
